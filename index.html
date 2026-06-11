@@ -1,0 +1,507 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; color: #000000; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; color: #000000; -webkit-text-stroke: #000000; min-height: 16.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Menlo; color: #000000; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 13.0px Menlo; font-kerning: none}
+    span.s3 {font: 13.0px Courier; font-kerning: none}
+    span.s4 {font: 13.0px 'Apple Color Emoji'; font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="ru"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;WANTED: </span><span class="s2">Дикий</span><span class="s1"> </span><span class="s2">Запад</span><span class="s1"> </span><span class="s2">в</span><span class="s1"> </span><span class="s2">Костышах</span><span class="s1"> 2026&lt;/title&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s1">Шрифты</span><span class="s3">: Rye (</span><span class="s1">для</span><span class="s3"> </span><span class="s1">заголовков</span><span class="s3">), </span><span class="s1">Санс</span><span class="s3">-</span><span class="s1">вестерн</span><span class="s3"> (</span><span class="s1">для</span><span class="s3"> </span><span class="s1">акцентов</span><span class="s3">) </span><span class="s1">и</span><span class="s3"> </span><span class="s1">четкий</span><span class="s3"> </span><span class="s1">пергаментный</span><span class="s3"> </span><span class="s1">шрифт</span><span class="s3"> --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Rye&amp;family=Ewert&amp;family=Special+Elite&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Атмосферный</span><span class="s3"> </span><span class="s1">бэкграунд</span><span class="s3">: </span><span class="s1">темное</span><span class="s3"> </span><span class="s1">выжженное</span><span class="s3"> </span><span class="s1">дерево</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #1a0f05;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-image:<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>radial-gradient(circle at 50% 50%, rgba(0,0,0,0.2), rgba(0,0,0,0.9)),</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>url('https://www.transparenttextures.com/patterns/dark-wood.png');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #2b1a09;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Special Elite', monospace; /* </span><span class="s2">Стилизация</span><span class="s1"> </span><span class="s2">под</span><span class="s1"> </span><span class="s2">печатную</span><span class="s1"> </span><span class="s2">машинку</span><span class="s1"> </span><span class="s2">шерифа</span><span class="s1"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 900px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 50px auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 0 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Эффект</span><span class="s3"> </span><span class="s1">сквозных</span><span class="s3"> </span><span class="s1">дыр</span><span class="s3"> </span><span class="s1">от</span><span class="s3"> </span><span class="s1">пуль</span><span class="s3"> </span><span class="s1">на</span><span class="s3"> </span><span class="s1">фоне</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.bullet-hole {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 35px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 35px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle, #000 20%, #222 40%, transparent 60%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px dashed rgba(255,255,255,0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 0.7;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.bh1 { top: 20px; left: -10px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.bh2 { top: 250px; right: -15px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.bh3 { bottom: 400px; left: -20px; }</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Постер</span><span class="s3"> WANTED </span><span class="s1">с</span><span class="s3"> </span><span class="s1">эффектом</span><span class="s3"> </span><span class="s1">обгоревших</span><span class="s3">/</span><span class="s1">рваных</span><span class="s3"> </span><span class="s1">краев</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.poster {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #e6caa3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 4px solid #4a2a0c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>outline: 12px solid #e6caa3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>outline-offset: -20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 20px 50px rgba(0,0,0,0.9), inset 0 0 100px rgba(74, 42, 12, 0.4);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 60px 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 4px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>/* </span><span class="s2">Рваный</span><span class="s1"> </span><span class="s2">край</span><span class="s1"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>clip-path: polygon(</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>0% 0%, 5% 1%, 10% 0%, 25% 2%, 40% 0%, 55% 1%, 70% 0%, 85% 3%, 100% 0%,<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>99% 25%, 100% 50%, 98% 75%, 100% 100%, 85% 99%, 70% 100%, 50% 97%, 30% 100%, 0% 100%,<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>1% 75%, 0% 50%, 2% 25%</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Скрещенные</span><span class="s3"> </span><span class="s1">револьверы</span><span class="s3"> (</span><span class="s1">символы</span><span class="s3">) */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.guns-decor {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filter: drop-shadow(2px 2px 0px rgba(0,0,0,0.2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h1 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Ewert', serif; /* </span><span class="s2">Максимально</span><span class="s1"> </span><span class="s2">дикий</span><span class="s1"> </span><span class="s2">ковбойский</span><span class="s1"> </span><span class="s2">шрифт</span><span class="s1"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 3.8rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 10px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-shadow: 2px 2px 0px #f7e6cc, 5px 5px 0px #380d08;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>letter-spacing: 3px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h2 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 2.2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #4a2a0c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 3px double #4a2a0c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-bottom: 5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.subtitle {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #593b1d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Стилизация</span><span class="s3"> </span><span class="s1">старых</span><span class="s3"> </span><span class="s1">укороченных</span><span class="s3"> </span><span class="s1">линий</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.western-delimiter {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.western-delimiter::before, .western-delimiter::after {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>content: '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 3px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(to right, transparent, #4a2a0c, transparent);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.western-delimiter span {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 24px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Секретные</span><span class="s3"> </span><span class="s1">координаты</span><span class="s3"> — </span><span class="s1">Таблица</span><span class="s3"> </span><span class="s1">объявлений</span><span class="s3"> </span><span class="s1">шерифа</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.info-board {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: rgba(0, 0, 0, 0.04);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 3px dashed #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 25px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: rotate(0.5deg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.info-line {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 15px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: left;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 1px dotted #4a2a0c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding-bottom: 5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.info-line strong {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Кричащее</span><span class="s3"> </span><span class="s1">объявление</span><span class="s3"> </span><span class="s1">дресс</span><span class="s3">-</span><span class="s1">кода</span><span class="s3"> </span><span class="s1">в</span><span class="s3"> </span><span class="s1">стиле</span><span class="s3"> "</span><span class="s1">Внимание</span><span class="s3"> </span><span class="s1">преступникам</span><span class="s3">!" */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.law-notice {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #e6caa3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 4px ridge #e6caa3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 20px rgba(0,0,0,0.4);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: rotate(-1deg);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.law-notice h3 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0 0 15px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.8rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #e6caa3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-shadow: 2px 2px 0 #000;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* --- </span><span class="s2">БАНДА</span><span class="s1"> </span><span class="s2">В</span><span class="s1"> </span><span class="s2">СБОРЕ</span><span class="s1"> (</span><span class="s2">Доски</span><span class="s1"> </span><span class="s2">объявлений</span><span class="s1">) --- */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.saloon-wall {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: grid;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gap: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 40px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.wanted-card {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #f0dec1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px solid #593b1d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 5px 5px 15px rgba(0,0,0,0.3);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: all 0.3s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">            </span>/* </span><span class="s1">Эффект</span><span class="s3"> </span><span class="s1">старого</span><span class="s3"> </span><span class="s1">выцветшего</span><span class="s3"> </span><span class="s1">фото</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filter: sepia(0.6) contrast(1.1) brightness(0.9);</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">            </span>/* </span><span class="s1">Анимация</span><span class="s3"> </span><span class="s1">покачивания</span><span class="s3"> </span><span class="s1">как</span><span class="s3"> </span><span class="s1">от</span><span class="s3"> </span><span class="s1">ветра</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform-origin: top center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>animation: swing 4s ease-in-out infinite alternate;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Разные</span><span class="s3"> </span><span class="s1">карточки</span><span class="s3"> </span><span class="s1">качаются</span><span class="s3"> </span><span class="s1">немного</span><span class="s3"> </span><span class="s1">вразнобой</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.saloon-wall div:nth-child(2) .wanted-card { animation-delay: -1s; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.saloon-wall div:nth-child(3) .wanted-card { animation-delay: -2s; }</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@keyframes swing {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>0% { transform: rotate(-1.5deg); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>100% { transform: rotate(1.5deg); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.wanted-card:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filter: sepia(0.1) contrast(1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.05) translateY(-5px) rotate(0deg) !important;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 15px 30px rgba(0,0,0,0.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.wanted-card::before {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>content: '</span><span class="s2">★</span><span class="s1"> WANTED </span><span class="s2">★</span><span class="s1">';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.photo-frame {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 4px solid #2b1a09;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 240px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overflow: hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #000;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.photo-frame img {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>object-fit: cover;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 0.85; /* </span><span class="s2">Эффект</span><span class="s1"> </span><span class="s2">старой</span><span class="s1"> </span><span class="s2">матовой</span><span class="s1"> </span><span class="s2">бумаги</span><span class="s1"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.card-name {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 12px 0 2px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #2b1a09;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* --- </span><span class="s2">МОДАЛЬНОЕ</span><span class="s1"> </span><span class="s2">ОКНО</span><span class="s1"> </span><span class="s2">ДОСЬЕ</span><span class="s1"> --- */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.sheriff-modal {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: fixed;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0; left: 0; width: 100%; height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: rgba(0,0,0,0.9);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 9999;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.dossier-box {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #f0dec1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 10px double #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 40px 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 500px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 40px #000;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.dossier-title {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Ewert', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.reward-tag {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #f0dec1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.4rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 20px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>letter-spacing: 2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.close-dossier {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 10px; right: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 35px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #731a10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Интерактивная</span><span class="s3"> </span><span class="s1">карта</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.map-frame {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 8px solid #4a2a0c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 30px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px rgba(0,0,0,0.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>/* </span><span class="s1">Кнопка</span><span class="s3"> "</span><span class="s1">ПОДТВЕРДИТЬ</span><span class="s3"> </span><span class="s1">ЯВКУ</span><span class="s3">" </span><span class="s1">как</span><span class="s3"> </span><span class="s1">золотой</span><span class="s3"> </span><span class="s1">слиток</span><span class="s3"> / </span><span class="s1">старая</span><span class="s3"> </span><span class="s1">бляха</span><span class="s3"> */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.gold-button {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #c48c31, #805510);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #fff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Rye', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.4rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 18px 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-decoration: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 3px solid #f0dec1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-shadow: 2px 2px 2px #000;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 20px rgba(0,0,0,0.4);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: all 0.2s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.gold-button:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #731a10, #380d08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 12px 25px rgba(0,0,0,0.6);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>h1 { font-size: 2.2rem; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>.poster { padding: 40px 15px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>body { font-size: 16px; }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">        </span>&lt;!-- </span><span class="s1">Бутафорские</span><span class="s3"> </span><span class="s1">дыры</span><span class="s3"> </span><span class="s1">от</span><span class="s3"> </span><span class="s1">пуль</span><span class="s3"> </span><span class="s1">на</span><span class="s3"> </span><span class="s1">фоне</span><span class="s3"> --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="bullet-hole bh1"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="bullet-hole bh2"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="bullet-hole bh3"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="poster"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="guns-decor"&gt;</span><span class="s4">⚔️</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h1&gt;</span><span class="s2">ВНИМАНИЕ</span><span class="s1">!&lt;/h1&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">            </span>&lt;div class="subtitle"&gt;</span><span class="s1">Разыскивается</span><span class="s3"> </span><span class="s1">банда</span><span class="s3"> </span><span class="s1">отчаянных</span><span class="s3"> </span><span class="s1">гостей</span><span class="s3"> </span><span class="s1">на</span><span class="s3"> </span><span class="s1">День</span><span class="s3"> </span><span class="s1">Рождения</span><span class="s3">&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="western-delimiter"&gt;&lt;span&gt;</span><span class="s4">🌵</span><span class="s1">&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="font-size: 1.25rem; line-height: 1.8; max-width: 650px; margin: 0 auto; font-weight: bold;"&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">                </span>«</span><span class="s1">Седлайте</span><span class="s3"> </span><span class="s1">коней</span><span class="s3">, </span><span class="s1">заряжайте</span><span class="s3"> </span><span class="s1">револьверы</span><span class="s3"> </span><span class="s1">весельем</span><span class="s3">! </span><span class="s1">Старый</span><span class="s3"> </span><span class="s1">округ</span><span class="s3"> </span><span class="s1">Костыши</span><span class="s3"> </span><span class="s1">содрогнется</span><span class="s3">. </span><span class="s1">Надвигается</span><span class="s3"> </span><span class="s1">празднование</span><span class="s3">, </span><span class="s1">какого</span><span class="s3"> </span><span class="s1">эти</span><span class="s3"> </span><span class="s1">земли</span><span class="s3"> </span><span class="s1">еще</span><span class="s3"> </span><span class="s1">не</span><span class="s3"> </span><span class="s1">видели</span><span class="s3">!»</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="western-delimiter"&gt;&lt;span&gt;</span><span class="s4">⭐</span><span class="s1">&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2&gt;</span><span class="s2">Ориентиры</span><span class="s1"> </span><span class="s2">и</span><span class="s1"> </span><span class="s2">Сроки</span><span class="s1">&lt;/h2&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="info-board"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="info-line"&gt;&lt;strong&gt;</span><span class="s4">🤠</span><span class="s1"> </span><span class="s2">МЕСТО</span><span class="s1"> </span><span class="s2">КЛЮЧЕВОЙ</span><span class="s1"> </span><span class="s2">СБОЙКИ</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">деревня</span><span class="s1"> </span><span class="s2">Костыши</span><span class="s1">, </span><span class="s2">Главный</span><span class="s1"> </span><span class="s2">Салун</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="info-line"&gt;&lt;strong&gt;</span><span class="s4">📅</span><span class="s1"> </span><span class="s2">ДАТА</span><span class="s1"> </span><span class="s2">НАЛЁТА</span><span class="s1">:&lt;/strong&gt; 27 </span><span class="s2">июня</span><span class="s1"> 2026 </span><span class="s2">года</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="info-line"&gt;&lt;strong&gt;</span><span class="s4">⏰</span><span class="s1"> </span><span class="s2">ВРЕМЯ</span><span class="s1"> </span><span class="s2">Х</span><span class="s1">:&lt;/strong&gt; </span><span class="s2">Ровно</span><span class="s1"> </span><span class="s2">в</span><span class="s1"> 12:00 (</span><span class="s2">Полдень</span><span class="s1">. </span><span class="s2">Опоздавшие</span><span class="s1"> </span><span class="s2">чистят</span><span class="s1"> </span><span class="s2">конюшню</span><span class="s1">)&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;!-- </span><span class="s2">Суровый</span><span class="s1"> </span><span class="s2">Кодекс</span><span class="s1"> </span><span class="s2">Дресс</span><span class="s1">-</span><span class="s2">кода</span><span class="s1"> --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="law-notice"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3&gt;</span><span class="s4">📜</span><span class="s1"> </span><span class="s2">ЗАКОН</span><span class="s1"> </span><span class="s2">ДИКОГО</span><span class="s1"> </span><span class="s2">ЗАПАДА</span><span class="s1">&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p style="font-size: 1.2rem; margin: 0;"&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">                    </span></span><span class="s1">Вход</span><span class="s3"> </span><span class="s1">без</span><span class="s3"> </span><span class="s1">ШЛЯПЫ</span><span class="s3"> </span><span class="s1">строго</span><span class="s3"> </span><span class="s1">запрещен</span><span class="s3">! </span><span class="s1">Местный</span><span class="s3"> </span><span class="s1">шериф</span><span class="s3"> </span><span class="s1">имеет</span><span class="s3"> </span><span class="s1">право</span><span class="s3"> </span><span class="s1">арестовать</span><span class="s3"> </span><span class="s1">любого</span><span class="s3">, </span><span class="s1">кто</span><span class="s3"> </span><span class="s1">явится</span><span class="s3"> </span><span class="s1">с</span><span class="s3"> </span><span class="s1">непокрытой</span><span class="s3"> </span><span class="s1">головой</span><span class="s3">. </span><span class="s1">Джинса</span><span class="s3">, </span><span class="s1">кожа</span><span class="s3">, </span><span class="s1">сапоги</span><span class="s3"> </span><span class="s1">со</span><span class="s3"> </span><span class="s1">шпорами</span><span class="s3"> </span><span class="s1">и</span><span class="s3"> </span><span class="s1">клетчатые</span><span class="s3"> </span><span class="s1">рубахи</span><span class="s3"> </span><span class="s1">дают</span><span class="s3"> </span><span class="s1">вам</span><span class="s3"> +10 </span><span class="s1">к</span><span class="s3"> </span><span class="s1">уважению</span><span class="s3"> </span><span class="s1">в</span><span class="s3"> </span><span class="s1">баре</span><span class="s3">!</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="western-delimiter"&gt;&lt;span&gt;</span><span class="s4">💰</span><span class="s1">&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2&gt;</span><span class="s2">Их</span><span class="s1"> </span><span class="s2">разыскивает</span><span class="s1"> </span><span class="s2">Шериф</span><span class="s1">&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="margin-bottom: 30px;"&gt;</span><span class="s2">Нажми</span><span class="s1"> </span><span class="s2">на</span><span class="s1"> </span><span class="s2">листовку</span><span class="s1">, </span><span class="s2">чтобы</span><span class="s1"> </span><span class="s2">прочесть</span><span class="s1"> </span><span class="s2">досье</span><span class="s1"> </span><span class="s2">бандита</span><span class="s1">:&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="saloon-wall"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- </span><span class="s2">Карточка</span><span class="s1"> 1 --&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div onclick="openDossier('</span><span class="s1">ГЛАВАРЬ</span><span class="s3"> </span><span class="s1">БАНДЫ</span><span class="s3">', '</span><span class="s1">АЛЕКСАНДР</span><span class="s3"> «</span><span class="s1">Быстрый</span><span class="s3"> </span><span class="s1">Билли</span><span class="s3">»', '$100 000 </span><span class="s1">в</span><span class="s3"> </span><span class="s1">золоте</span><span class="s3">', '</span><span class="s1">Организатор</span><span class="s3"> </span><span class="s1">дерзкого</span><span class="s3"> </span><span class="s1">налета</span><span class="s3"> </span><span class="s1">на</span><span class="s3"> </span><span class="s1">Костыши</span><span class="s3"> </span><span class="s1">по</span><span class="s3"> </span><span class="s1">случаю</span><span class="s3"> </span><span class="s1">своего</span><span class="s3"> </span><span class="s1">Дня</span><span class="s3"> </span><span class="s1">Рождения</span><span class="s3">. </span><span class="s1">Особо</span><span class="s3"> </span><span class="s1">опасен</span><span class="s3">: </span><span class="s1">заставляет</span><span class="s3"> </span><span class="s1">всех</span><span class="s3"> </span><span class="s1">пить</span><span class="s3"> </span><span class="s1">виски</span><span class="s3"> </span><span class="s1">и</span><span class="s3"> </span><span class="s1">безудержно</span><span class="s3"> </span><span class="s1">танцевать</span><span class="s3"> </span><span class="s1">до</span><span class="s3"> </span><span class="s1">утра</span><span class="s3">. </span><span class="s1">Брать</span><span class="s3"> </span><span class="s1">тепленьким</span><span class="s3">!')"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="wanted-card"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="photo-frame"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;img src="https://images.unsplash.com/photo-1590012357919-49c4946d0a7a?w=500" alt="</span><span class="s2">Именинник</span><span class="s1">"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="card-name"&gt;</span><span class="s2">Александр</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div style="color: #731a10; font-size: 0.9rem;"&gt;«</span><span class="s2">Быстрый</span><span class="s1"> </span><span class="s2">Билли</span><span class="s1">»&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- </span><span class="s2">Карточка</span><span class="s1"> 2 --&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div onclick="openDossier('</span><span class="s1">ОПАСНАЯ</span><span class="s3"> </span><span class="s1">ЛЕДИ</span><span class="s3">', '</span><span class="s1">МАРИЯ</span><span class="s3"> «</span><span class="s1">Каламити</span><span class="s3"> </span><span class="s1">Джейн</span><span class="s3">»', '50 </span><span class="s1">голов</span><span class="s3"> </span><span class="s1">скота</span><span class="s3">', '</span><span class="s1">Метко</span><span class="s3"> </span><span class="s1">стреляет</span><span class="s3"> </span><span class="s1">колкими</span><span class="s3"> </span><span class="s1">шутками</span><span class="s3">, </span><span class="s1">способна</span><span class="s3"> </span><span class="s1">перепить</span><span class="s3"> </span><span class="s1">ковбоя</span><span class="s3"> </span><span class="s1">средней</span><span class="s3"> </span><span class="s1">тяжести</span><span class="s3">. </span><span class="s1">Особые</span><span class="s3"> </span><span class="s1">приметы</span><span class="s3">: </span><span class="s1">грациозно</span><span class="s3"> </span><span class="s1">поправляет</span><span class="s3"> </span><span class="s1">шляпу</span><span class="s3"> </span><span class="s1">перед</span><span class="s3"> </span><span class="s1">тем</span><span class="s3">, </span><span class="s1">как</span><span class="s3"> </span><span class="s1">забрать</span><span class="s3"> </span><span class="s1">весь</span><span class="s3"> </span><span class="s1">банк</span><span class="s3"> </span><span class="s1">в</span><span class="s3"> </span><span class="s1">покер</span><span class="s3">.')"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="wanted-card"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="photo-frame"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500" alt="</span><span class="s2">Гость</span><span class="s1"> 1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="card-name"&gt;</span><span class="s2">Мария</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div style="color: #731a10; font-size: 0.9rem;"&gt;«</span><span class="s2">Хитрая</span><span class="s1"> </span><span class="s2">Маша</span><span class="s1">»&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- </span><span class="s2">Карточка</span><span class="s1"> 3 --&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">                </span>&lt;div onclick="openDossier('</span><span class="s1">КОНТРАБАНДИСТ</span><span class="s3">', '</span><span class="s1">ДМИТРИЙ</span><span class="s3"> «</span><span class="s1">Бешеный</span><span class="s3"> </span><span class="s1">Дог</span><span class="s3">»', '</span><span class="s1">Сундук</span><span class="s3"> </span><span class="s1">патронов</span><span class="s3">', '</span><span class="s1">Поставляет</span><span class="s3"> </span><span class="s1">лучшее</span><span class="s3"> </span><span class="s1">настроение</span><span class="s3"> </span><span class="s1">в</span><span class="s3"> </span><span class="s1">салун</span><span class="s3">. </span><span class="s1">Разыскивается</span><span class="s3"> </span><span class="s1">за</span><span class="s3"> </span><span class="s1">кражу</span><span class="s3"> </span><span class="s1">покоя</span><span class="s3"> </span><span class="s1">во</span><span class="s3"> </span><span class="s1">всех</span><span class="s3"> </span><span class="s1">окрестных</span><span class="s3"> </span><span class="s1">штатах</span><span class="s3"> </span><span class="s1">и</span><span class="s3"> </span><span class="s1">за</span><span class="s3"> </span><span class="s1">мастерское</span><span class="s3"> </span><span class="s1">рассказывание</span><span class="s3"> </span><span class="s1">ковбойских</span><span class="s3"> </span><span class="s1">баек</span><span class="s3"> </span><span class="s1">у</span><span class="s3"> </span><span class="s1">костра</span><span class="s3">.')"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="wanted-card"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="photo-frame"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500" alt="</span><span class="s2">Гость</span><span class="s1"> 2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="card-name"&gt;</span><span class="s2">Дмитрий</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div style="color: #731a10; font-size: 0.9rem;"&gt;«</span><span class="s2">Дядя</span><span class="s1"> </span><span class="s2">Дима</span><span class="s1">»&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="western-delimiter"&gt;&lt;span&gt;</span><span class="s4">🗺️</span><span class="s1">&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2&gt;</span><span class="s2">Карта</span><span class="s1"> </span><span class="s2">для</span><span class="s1"> </span><span class="s2">твоего</span><span class="s1"> </span><span class="s2">мустанга</span><span class="s1">&lt;/h2&gt;</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">            </span>&lt;p&gt;</span><span class="s1">Держи</span><span class="s3"> </span><span class="s1">курс</span><span class="s3"> </span><span class="s1">по</span><span class="s3"> </span><span class="s1">старой</span><span class="s3"> </span><span class="s1">пыльной</span><span class="s3"> </span><span class="s1">тропе</span><span class="s3"> </span><span class="s1">до</span><span class="s3"> </span><span class="s1">упора</span><span class="s3">:&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="map-frame"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;iframe src="https://yandex.ru/map-widget/v1/?text=</span><span class="s2">деревня</span><span class="s1">%20</span><span class="s2">Костыши</span><span class="s1">&amp;z=14" width="100%" height="420" frameborder="0" allowfullscreen="true" style="display:block;"&gt;&lt;/iframe&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="western-delimiter"&gt;&lt;span&gt;</span><span class="s4">✉️</span><span class="s1">&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p style="font-size: 1.2rem; font-weight: bold; color: #731a10;"&gt;</span><span class="s2">Черкни</span><span class="s1"> </span><span class="s2">весточку</span><span class="s1">, </span><span class="s2">ковбой</span><span class="s1">, </span><span class="s2">прискачешь</span><span class="s1"> </span><span class="s2">ли</span><span class="s1"> </span><span class="s2">ты</span><span class="s1"> </span><span class="s2">на</span><span class="s1"> </span><span class="s2">наш</span><span class="s1"> </span><span class="s2">костер</span><span class="s1">?&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;a href="https://t.me/your_username" target="_blank" class="gold-button"&gt;</span><span class="s2">ПОДТВЕРДИТЬ</span><span class="s1"> </span><span class="s2">ЯВКУ</span><span class="s1">&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p3"><span class="s3"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s1">ТЕМАТИЧЕСКОЕ</span><span class="s3"> </span><span class="s1">ОКНО</span><span class="s3"> </span><span class="s1">С</span><span class="s3"> </span><span class="s1">ДОСЬЕ</span><span class="s3"> --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="sheriff-modal" id="dossierModal" onclick="closeDossier()"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="dossier-box" onclick="event.stopPropagation()"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="close-dossier" onclick="closeDossier()"&gt;&amp;times;&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="dossier-title" id="dossierRole"&gt;</span><span class="s2">СТАТУС</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="dossierName" style="font-family: 'Rye', serif; font-size: 1.8rem; margin: 10px 0; color: #2b1a09;"&gt;</span><span class="s2">Имя</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="reward-tag" id="dossierReward"&gt;</span><span class="s2">НАГРАДА</span><span class="s1">: $000&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p id="dossierDesc" style="line-height: 1.6; text-align: left; font-size: 1.1rem; color: #2b1a09; border-top: 2px dashed #731a10; padding-top: 15px;"&gt;&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function openDossier(role, name, reward, desc) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierRole').innerText = role;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierName').innerText = name;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierReward').innerText = "</span><span class="s2">НАГРАДА</span><span class="s1">: " + reward;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierDesc').innerText = desc;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierModal').style.display = 'flex';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function closeDossier() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('dossierModal').style.display = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><br>
+</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
